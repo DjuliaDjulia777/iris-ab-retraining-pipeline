@@ -110,8 +110,8 @@ curl -XPOST localhost:5000/admin/reload         # после promote
 | Flask делит трафик и логирует версию | `tests/test_routing.py` (точность разбиения), `logs/requests.csv` |
 | Единый отчёт, бизнес-метрики | `reports/ab_report.md`, `REPORT.md` |
 | Конфиги через `.env` | `.env.example`, `src/config.py` |
-| Презентация | docs/presentation.pdf |
-| Доказательства запуска Airflow | `docs/airflow_runs/*.log` (`airflow dags test`: ветка без drift, ветка с drift, решение по A/B) |
+| Презентация | /presentation.pdf |
+| Доказательства запуска Airflow | Скриншоты работы пайплайна.pdf `docs/airflow_runs/*.log` (`airflow dags test`: ветка без drift, ветка с drift, решение по A/B) |
 | Публичный репозиторий | https://github.com/DjuliaDjulia777/iris-ab-retraining-pipeline/ |
 
 ## Ограничения (честно)
