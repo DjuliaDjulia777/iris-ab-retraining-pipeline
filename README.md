@@ -110,7 +110,7 @@ curl -XPOST localhost:5000/admin/reload         # после promote
 | Flask делит трафик и логирует версию | `tests/test_routing.py` (точность разбиения), `logs/requests.csv` |
 | Единый отчёт, бизнес-метрики | `reports/ab_report.md`, `REPORT.md` |
 | Конфиги через `.env` | `.env.example`, `src/config.py` |
-| Презентация | 6 слайдов (создана в Claude, ссылка выдана в чате) — экспортируйте `Share → Export → PDF/PowerPoint` и положите в `docs/` |
+| Презентация | docs/presentation.pdf |
 | Доказательства запуска Airflow | `docs/airflow_runs/*.log` (`airflow dags test`: ветка без drift, ветка с drift, решение по A/B) |
 | Публичный репозиторий | см. ниже |
 
