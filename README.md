@@ -112,7 +112,7 @@ curl -XPOST localhost:5000/admin/reload         # после promote
 | Конфиги через `.env` | `.env.example`, `src/config.py` |
 | Презентация | docs/presentation.pdf |
 | Доказательства запуска Airflow | `docs/airflow_runs/*.log` (`airflow dags test`: ветка без drift, ветка с drift, решение по A/B) |
-| Публичный репозиторий | см. ниже |
+| Публичный репозиторий | https://github.com/DjuliaDjulia777/iris-ab-retraining-pipeline/ |
 
 ## Ограничения (честно)
 
