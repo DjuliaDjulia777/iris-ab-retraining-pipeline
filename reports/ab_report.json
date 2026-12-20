@@ -1,0 +1,92 @@
+{
+  "n_requests_with_feedback": 600,
+  "n_A": 360,
+  "n_B": 240,
+  "A": {
+    "n": 360,
+    "accuracy": 0.8416666666666667,
+    "precision_macro": 0.8961748633879781,
+    "recall_macro": 0.8362068965517242,
+    "f1_macro": 0.829939898289413,
+    "confusion_matrix": [
+      [
+        118,
+        0,
+        0
+      ],
+      [
+        0,
+        59,
+        57
+      ],
+      [
+        0,
+        0,
+        126
+      ]
+    ],
+    "roc_auc_ovr": 0.9948591897079743,
+    "conversion_rate": 0.8416666666666667,
+    "revenue_total": 2859.0,
+    "revenue_per_request": 7.941666666666666,
+    "avg_confidence": 0.9639294527777779,
+    "avg_latency_ms": 3.46865,
+    "model_versions": [
+      "1"
+    ]
+  },
+  "B": {
+    "n": 240,
+    "accuracy": 0.975,
+    "precision_macro": 0.9762815969761398,
+    "recall_macro": 0.9762815969761398,
+    "f1_macro": 0.9761904761904763,
+    "confusion_matrix": [
+      [
+        72,
+        0,
+        0
+      ],
+      [
+        0,
+        81,
+        2
+      ],
+      [
+        0,
+        4,
+        81
+      ]
+    ],
+    "roc_auc_ovr": 0.9984481456688864,
+    "conversion_rate": 0.975,
+    "revenue_total": 2322.0,
+    "revenue_per_request": 9.675,
+    "avg_confidence": 0.9703333333333334,
+    "avg_latency_ms": 7.285383333333333,
+    "model_versions": [
+      "2"
+    ]
+  },
+  "stats": {
+    "categorical_test": "chi-square",
+    "chi2": 27.241287576483106,
+    "p_value_correctness": 1.795825218573297e-07,
+    "t_test_correctness": {
+      "t": 6.129403054219681,
+      "p_value": 1.7361808880073084e-09
+    },
+    "t_test_revenue": {
+      "t": 6.1294030542196865,
+      "p_value": 1.7361808880072577e-09
+    },
+    "accuracy_diff_B_minus_A": 0.1333333333333333,
+    "accuracy_diff_95ci": [
+      0.09069731624951258,
+      0.17596935041715403
+    ],
+    "alpha": 0.05
+  },
+  "decision": "PROMOTE",
+  "reason": "B значимо лучше A по accuracy, не хуже по recall и выручке"
+}

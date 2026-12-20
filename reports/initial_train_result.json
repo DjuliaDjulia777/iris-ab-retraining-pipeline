@@ -1,0 +1,46 @@
+{
+  "prefix": "initial",
+  "timestamp": "2026-12-20T15:04:53+00:00",
+  "best_model": "Linear Discriminant Analysis",
+  "best_model_id": "lda",
+  "cv_metrics": {
+    "Accuracy": 0.9731,
+    "AUC": 0.0,
+    "Recall": 0.9731,
+    "Prec.": 0.9765,
+    "F1": 0.9731,
+    "Kappa": 0.9597,
+    "MCC": 0.9614
+  },
+  "holdout_metrics": {
+    "n": 38,
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        13,
+        0
+      ],
+      [
+        0,
+        0,
+        13
+      ]
+    ],
+    "roc_auc_ovr": 1.0
+  },
+  "n_models_compared": 14,
+  "model_path": "/home/claude/iris-ab-retraining-pipeline/models/initial_model.pkl",
+  "leaderboard_path": "/home/claude/iris-ab-retraining-pipeline/reports/initial_leaderboard.csv",
+  "train_path": "/home/claude/iris-ab-retraining-pipeline/data/initial_train.csv",
+  "holdout_path": "/home/claude/iris-ab-retraining-pipeline/data/initial_holdout.csv",
+  "source_data": "/home/claude/iris-ab-retraining-pipeline/data/reference.csv"
+}

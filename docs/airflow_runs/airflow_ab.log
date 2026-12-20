@@ -1,0 +1,51 @@
+/home/claude/.venv-af/lib/python3.11/site-packages/airflow/cli/commands/dag_command.py:48 UserWarning: Could not import graphviz. Rendering graph to the graphical format will not be possible.
+[2026-12-20T15:04:03.213+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/claude/iris-ab-retraining-pipeline/dags
+[2026-12-20T15:04:03.242+0000] {dag.py:4435} INFO - dagrun id: iris_ab_decision
+[2026-12-20T15:04:03.249+0000] {dag.py:4451} INFO - created dagrun <DagRun iris_ab_decision @ 2026-12-20 00:00:00+00:00: manual__2026-12-20T00:00:00+00:00, state:running, queued_at: None. externally triggered: False>
+[2026-12-20T15:04:03.262+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=analyze_ab map_index=-1
+[2026-12-20T15:04:03.263+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_ab_decision.analyze_ab manual__2026-12-20T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:04:03,287] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='analyze_ab' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:03.287+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='analyze_ab' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:03.288+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-20 15:04:04,314] {python.py:240} INFO - Done. Returned value was: {'n_A': 360, 'n_B': 240, 'decision': 'PROMOTE', 'reason': 'B значимо лучше A по accuracy, не хуже по recall и выручке', 'p_value': 1.795825218573297e-07}
+[2026-12-20T15:04:04.314+0000] {python.py:240} INFO - Done. Returned value was: {'n_A': 360, 'n_B': 240, 'decision': 'PROMOTE', 'reason': 'B значимо лучше A по accuracy, не хуже по recall и выручке', 'p_value': 1.795825218573297e-07}
+[2026-12-20T15:04:04.322+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:04:04.322+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_ab_decision, task_id=analyze_ab, run_id=manual__2026-12-20T00:00:00+00:00, execution_date=20261220T000000, start_date=, end_date=20261220T150404
+[2026-12-20T15:04:04.328+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=analyze_ab map_index=-1
+[2026-12-20T15:04:04.337+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=decide map_index=-1
+[2026-12-20T15:04:04.337+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_ab_decision.decide manual__2026-12-20T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:04:04,346] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='decide' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:04.346+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='decide' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:04.347+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-20 15:04:04,349] {python.py:240} INFO - Done. Returned value was: promote_to_production
+[2026-12-20T15:04:04.349+0000] {python.py:240} INFO - Done. Returned value was: promote_to_production
+[2026-12-20 15:04:04,349] {branch.py:38} INFO - Branch into promote_to_production
+[2026-12-20T15:04:04.349+0000] {branch.py:38} INFO - Branch into promote_to_production
+[2026-12-20T15:04:04.349+0000] {skipmixin.py:233} INFO - Following branch {'promote_to_production'}
+[2026-12-20T15:04:04.353+0000] {skipmixin.py:281} INFO - Skipping tasks [('extend_test', -1), ('reject_staging', -1)]
+[2026-12-20T15:04:04.359+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:04:04.359+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_ab_decision, task_id=decide, run_id=manual__2026-12-20T00:00:00+00:00, execution_date=20261220T000000, start_date=, end_date=20261220T150404
+[2026-12-20T15:04:04.364+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=decide map_index=-1
+[2026-12-20T15:04:04.370+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=promote_to_production map_index=-1
+[2026-12-20T15:04:04.371+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_ab_decision.promote_to_production manual__2026-12-20T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:04:04,379] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='promote_to_production' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:04.379+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='promote_to_production' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:04.380+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-20 15:04:05,743] {python.py:240} INFO - Done. Returned value was: {'promoted': True, 'version': 2, 'reference_updated': True}
+[2026-12-20T15:04:05.743+0000] {python.py:240} INFO - Done. Returned value was: {'promoted': True, 'version': 2, 'reference_updated': True}
+[2026-12-20T15:04:05.749+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:04:05.749+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_ab_decision, task_id=promote_to_production, run_id=manual__2026-12-20T00:00:00+00:00, execution_date=20261220T000000, start_date=, end_date=20261220T150405
+[2026-12-20T15:04:05.754+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=promote_to_production map_index=-1
+[2026-12-20T15:04:05.760+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=reload_router map_index=-1
+[2026-12-20T15:04:05.760+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_ab_decision.reload_router manual__2026-12-20T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:04:05,769] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='reload_router' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:05.769+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='iris_ab_decision' AIRFLOW_CTX_TASK_ID='reload_router' AIRFLOW_CTX_EXECUTION_DATE='2026-12-20T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-20T00:00:00+00:00'
+[2026-12-20T15:04:05.770+0000] {taskinstance.py:732} INFO - ::endgroup::
+{"A":2,"B":null}
+[2026-12-20 15:04:05,783] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-20T15:04:05.783+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-20T15:04:05.785+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:04:05.785+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_ab_decision, task_id=reload_router, run_id=manual__2026-12-20T00:00:00+00:00, execution_date=20261220T000000, start_date=, end_date=20261220T150405
+[2026-12-20T15:04:05.790+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=reload_router map_index=-1
+[2026-12-20T15:04:05.793+0000] {dagrun.py:854} INFO - Marking run <DagRun iris_ab_decision @ 2026-12-20 00:00:00+00:00: manual__2026-12-20T00:00:00+00:00, state:running, queued_at: None. externally triggered: False> successful
+[2026-12-20T15:04:05.793+0000] {dagrun.py:905} INFO - DagRun Finished: dag_id=iris_ab_decision, execution_date=2026-12-20 00:00:00+00:00, run_id=manual__2026-12-20T00:00:00+00:00, run_start_date=2026-12-20 00:00:00+00:00, run_end_date=2026-12-20 15:04:05.793823+00:00, run_duration=54245.793823, state=success, external_trigger=False, run_type=manual, data_interval_start=2026-12-20 00:00:00+00:00, d

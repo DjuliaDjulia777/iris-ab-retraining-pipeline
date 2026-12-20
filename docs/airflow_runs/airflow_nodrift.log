@@ -1,0 +1,55 @@
+/home/claude/.venv-af/lib/python3.11/site-packages/airflow/cli/commands/dag_command.py:48 UserWarning: Could not import graphviz. Rendering graph to the graphical format will not be possible.
+[2026-12-20T15:03:27.019+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/claude/iris-ab-retraining-pipeline/dags
+[2026-12-20T15:03:27.059+0000] {dag.py:4435} INFO - dagrun id: iris_drift_retraining
+[2026-12-20T15:03:27.068+0000] {dag.py:4451} INFO - created dagrun <DagRun iris_drift_retraining @ 2026-12-19 00:00:00+00:00: manual__2026-12-19T00:00:00+00:00, state:running, queued_at: None. externally triggered: False>
+[2026-12-20T15:03:27.090+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=wait_for_current_data map_index=-1
+[2026-12-20T15:03:27.090+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_drift_retraining.wait_for_current_data manual__2026-12-19T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:03:27,126] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='wait_for_current_data' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.126+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='wait_for_current_data' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.128+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-20 15:03:27,147] {python.py:75} INFO - Poking callable: <function _enough_current_data at 0x7fd654a7d120>
+[2026-12-20T15:03:27.147+0000] {python.py:75} INFO - Poking callable: <function _enough_current_data at 0x7fd654a7d120>
+[2026-12-20 15:03:27,147] {base.py:339} INFO - Success criteria met. Exiting.
+[2026-12-20T15:03:27.147+0000] {base.py:339} INFO - Success criteria met. Exiting.
+[2026-12-20T15:03:27.151+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:03:27.152+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_drift_retraining, task_id=wait_for_current_data, run_id=manual__2026-12-19T00:00:00+00:00, execution_date=20261219T000000, start_date=, end_date=20261220T150327
+[2026-12-20T15:03:27.161+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=wait_for_current_data map_index=-1
+[2026-12-20T15:03:27.171+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=check_drift map_index=-1
+[2026-12-20T15:03:27.171+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_drift_retraining.check_drift manual__2026-12-19T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:03:27,183] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='check_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.183+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='check_drift' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.183+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-20 15:03:27,184] {baseoperator.py:423} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-12-20T15:03:27.184+0000] {baseoperator.py:423} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+drift_score=0.1594 threshold=0.2 detected=False force=False
+[2026-12-20 15:03:27,697] {python.py:240} INFO - Done. Returned value was: skip_retraining
+[2026-12-20T15:03:27.697+0000] {python.py:240} INFO - Done. Returned value was: skip_retraining
+[2026-12-20 15:03:27,697] {branch.py:38} INFO - Branch into skip_retraining
+[2026-12-20T15:03:27.697+0000] {branch.py:38} INFO - Branch into skip_retraining
+[2026-12-20T15:03:27.698+0000] {skipmixin.py:233} INFO - Following branch {'skip_retraining'}
+[2026-12-20T15:03:27.701+0000] {skipmixin.py:281} INFO - Skipping tasks [('train_automl', -1)]
+[2026-12-20T15:03:27.708+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:03:27.708+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_drift_retraining, task_id=check_drift, run_id=manual__2026-12-19T00:00:00+00:00, execution_date=20261219T000000, start_date=, end_date=20261220T150327
+[2026-12-20T15:03:27.713+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=check_drift map_index=-1
+[2026-12-20T15:03:27.721+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=skip_retraining map_index=-1
+[2026-12-20T15:03:27.721+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_drift_retraining.skip_retraining manual__2026-12-19T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:03:27,731] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='skip_retraining' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.731+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='skip_retraining' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.731+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-20T15:03:27.733+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:03:27.733+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_drift_retraining, task_id=skip_retraining, run_id=manual__2026-12-19T00:00:00+00:00, execution_date=20261219T000000, start_date=, end_date=20261220T150327
+[2026-12-20T15:03:27.737+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=skip_retraining map_index=-1
+[2026-12-20T15:03:27.744+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=summary map_index=-1
+[2026-12-20T15:03:27.744+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: iris_drift_retraining.summary manual__2026-12-19T00:00:00+00:00 [scheduled]>
+[2026-12-20 15:03:27,755] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='summary' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.755+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mlops' AIRFLOW_CTX_DAG_ID='iris_drift_retraining' AIRFLOW_CTX_TASK_ID='summary' AIRFLOW_CTX_EXECUTION_DATE='2026-12-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-19T00:00:00+00:00'
+[2026-12-20T15:03:27.755+0000] {taskinstance.py:732} INFO - ::endgroup::
+drift: {'timestamp': '2026-12-20T15:03:27+00:00', 'method': 'psi', 'threshold': 0.2, 'drift_score': 0.1594, 'drift_detected': False, 'drifted_features': [], 'n_reference': 112, 'n_current': 300, 'max_psi': 0.1594}
+register: None
+[2026-12-20 15:03:27,758] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-20T15:03:27.758+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-20T15:03:27.760+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-20T15:03:27.760+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=iris_drift_retraining, task_id=summary, run_id=manual__2026-12-19T00:00:00+00:00, execution_date=20261219T000000, start_date=, end_date=20261220T150327
+[2026-12-20T15:03:27.764+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=summary map_index=-1
+[2026-12-20T15:03:27.766+0000] {dagrun.py:854} INFO - Marking run <DagRun iris_drift_retraining @ 2026-12-19 00:00:00+00:00: manual__2026-12-19T00:00:00+00:00, state:running, queued_at: None. externally triggered: False> successful
+[2026-12-20T15:03:27.766+0000] {dagrun.py:905} INFO - DagRun Finished: dag_id=iris_drift_retraining, execution_date=2026-12-19 00:00:00+00:00, run_id=manual__2026-12-19T00:00:00+00:00, run_start_date=2026-12-19 00:00:00+00:00, run_end_date=2026-12-20 15:03:27.766440+00:00, run_duration=140607.76644, state=success, external_trigger=False, run_type=manual, data_interval_start=2026-12-18 00:00:00+00:

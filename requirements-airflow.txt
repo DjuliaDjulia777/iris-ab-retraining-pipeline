@@ -1,0 +1,8 @@
+# Окружение Airflow (отдельное от ML-окружения — см. README, «изоляция зависимостей»).
+# Ставить с constraints:
+# pip install "apache-airflow==2.10.5" --constraint https://raw.githubusercontent.com/apache/airflow/constraints-2.10.5/constraints-3.11.txt
+apache-airflow==2.10.5
+pandas
+numpy
+scipy
+python-dotenv

@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-12-20T15:04:56+00:00",
+  "method": "psi",
+  "threshold": 0.2,
+  "drift_score": 1.7401,
+  "drift_detected": true,
+  "drifted_features": [
+    "sepal_length",
+    "sepal_width",
+    "petal_length",
+    "petal_width"
+  ],
+  "n_reference": 112,
+  "n_current": 300,
+  "features": {
+    "sepal_length": {
+      "psi": 0.6656,
+      "ks_stat": 0.2469,
+      "ks_pvalue": 7.258530425854059e-05,
+      "mean_ref": 5.878,
+      "mean_cur": 6.345,
+      "median_ref": 5.8,
+      "median_cur": 6.245,
+      "mean_shift_std": 0.548
+    },
+    "sepal_width": {
+      "psi": 0.4585,
+      "ks_stat": 0.2871,
+      "ks_pvalue": 1.944342466005905e-06,
+      "mean_ref": 3.066,
+      "mean_cur": 2.86,
+      "median_ref": 3.0,
+      "median_cur": 2.83,
+      "mean_shift_std": 0.464
+    },
+    "petal_length": {
+      "psi": 1.7401,
+      "ks_stat": 0.3093,
+      "ks_pvalue": 2.072878737519863e-07,
+      "mean_ref": 3.764,
+      "mean_cur": 4.468,
+      "median_ref": 4.3,
+      "median_cur": 4.92,
+      "mean_shift_std": 0.394
+    },
+    "petal_width": {
+      "psi": 1.0824,
+      "ks_stat": 0.2937,
+      "ks_pvalue": 1.0208985948621836e-06,
+      "mean_ref": 1.194,
+      "mean_cur": 1.527,
+      "median_ref": 1.3,
+      "median_cur": 1.635,
+      "mean_shift_std": 0.433
+    }
+  }
+}

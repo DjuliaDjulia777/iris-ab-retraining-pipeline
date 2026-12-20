@@ -1,0 +1,46 @@
+{
+  "prefix": "candidate",
+  "timestamp": "2026-12-20T15:05:07+00:00",
+  "best_model": "Random Forest Classifier",
+  "best_model_id": "rf",
+  "cv_metrics": {
+    "Accuracy": 0.9867,
+    "AUC": 0.9979,
+    "Recall": 0.9867,
+    "Prec.": 0.9875,
+    "F1": 0.9867,
+    "Kappa": 0.98,
+    "MCC": 0.9804
+  },
+  "holdout_metrics": {
+    "n": 75,
+    "accuracy": 0.96,
+    "precision_macro": 0.9614197530864198,
+    "recall_macro": 0.9605128205128205,
+    "f1_macro": 0.960723912206392,
+    "confusion_matrix": [
+      [
+        24,
+        0,
+        0
+      ],
+      [
+        0,
+        25,
+        1
+      ],
+      [
+        0,
+        2,
+        23
+      ]
+    ],
+    "roc_auc_ovr": 0.9978867608581895
+  },
+  "n_models_compared": 14,
+  "model_path": "/home/claude/iris-ab-retraining-pipeline/models/candidate_model.pkl",
+  "leaderboard_path": "/home/claude/iris-ab-retraining-pipeline/reports/candidate_leaderboard.csv",
+  "train_path": "/home/claude/iris-ab-retraining-pipeline/data/candidate_train.csv",
+  "holdout_path": "/home/claude/iris-ab-retraining-pipeline/data/candidate_holdout.csv",
+  "source_data": "/home/claude/iris-ab-retraining-pipeline/data/current.csv"
+}
