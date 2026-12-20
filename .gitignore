@@ -10,3 +10,4 @@ logs/*.log
 
 models/*.pkl
 logs/flask_stdout.log
+logs.log
