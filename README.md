@@ -114,12 +114,6 @@ curl -XPOST localhost:5000/admin/reload         # после promote
 | Доказательства запуска Airflow | `docs/airflow_runs/*.log` (`airflow dags test`: ветка без drift, ветка с drift, решение по A/B) |
 | Публичный репозиторий | см. ниже |
 
-## Публикация в GitHub
-
-```bash
-git remote add origin git@github.com:<you>/iris-ab-retraining-pipeline.git && git push -u origin main
-```
-
 ## Ограничения (честно)
 
 * Iris — крошечный датасет; drift **эмулируется** сдвигом признаков (`src/data.py`). Поток для A/B строится из тех же 150 строк Iris (бутстрэп + шум), поэтому абсолютные accuracy оптимистичны; сравнение A vs B — корректно, прогноз для реального продакшена — нет.
